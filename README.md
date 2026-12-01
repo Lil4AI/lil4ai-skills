@@ -33,7 +33,7 @@ No build step — the folder works as-is.
 
 ## Adding a skill
 
-1. Copy `template/` to `skills/<your-skill-name>/`.
+1. Copy `template/` to `skills/<your-skill-name>/` and rename `SKILL.template.md` to `SKILL.md`. (The template file is deliberately not named `SKILL.md`, so installers don't pick it up as a skill.)
 2. The folder name and the frontmatter `name` must match.
 3. Write the `description` with care: it is both the catalog entry and the trigger that decides when an agent loads the skill. Say what the skill does, the phrases that should trigger it, and when *not* to use it.
 4. Keep each skill self-contained — everything it needs lives inside its own folder.
