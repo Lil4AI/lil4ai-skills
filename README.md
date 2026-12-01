@@ -9,6 +9,7 @@ Each skill is a self-contained folder with a `SKILL.md` file — an instruction 
 | Skill | What it does | Use it when |
 | --- | --- | --- |
 | [commit-message](skills/commit-message/) | Writes a clear Conventional Commits message from your actual diff | You ask for a commit message — "write a commit message", "コミットメッセージ書いて" |
+| [skill-authoring](skills/skill-authoring/) | Create, improve, and verify agent skills (SKILL.md playbooks) — drafting, failure-matched guidance, baseline testing, and trigger tuning | You ask to create a skill, turn a workflow into a skill, fix an existing skill, or check one before publishing — "スキルを作りたい", "スキルを改善したい" |
 
 ## Install
 
