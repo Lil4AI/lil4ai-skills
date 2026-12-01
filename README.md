@@ -12,6 +12,9 @@ Each skill is a self-contained folder with a `SKILL.md` file — an instruction 
 | [skill-authoring](skills/skill-authoring/) | Create, improve, and verify agent skills (SKILL.md playbooks) — drafting, failure-matched guidance, baseline testing, and trigger tuning | You ask to create a skill, turn a workflow into a skill, fix an existing skill, or check one before publishing — "スキルを作りたい", "スキルを改善したい" |
 | [git-rescue](skills/git-rescue/) | Diagnose Git mistakes from symptoms and guide safe recovery — preserve the current state first, then recover with reflog and backup anchors | You committed to the wrong branch, lost commits after a reset, or are stuck in a conflict — "ブランチ間違えた", "resetで消えた", "gitやらかした" |
 | [debug-root-cause](skills/debug-root-cause/) | Diagnose bugs and failing tests with a strict reproduce → hypothesize → isolate → fix → verify loop — no band-aid patches, no unrelated edits | A bug, stack trace, or failing test to fix — "エラーが出る", "テストが落ちる", "バグ調査" |
+| [plan-before-code](skills/plan-before-code/) | Require a concise implementation plan (files, steps, risks, verification) and user approval before writing code — no runaway diffs | You want a feature implemented or a refactor done — "実装して", "機能追加して", "リファクタして" |
+| [env-doctor](skills/env-doctor/) | Diagnose environment and toolchain failures layer by layer (runtime → dependencies → env vars → PATH) with read-only checks before any reinstall | "環境が動かない", "コマンドが見つからない", "ビルドが通らない", "モジュールが見つからない" |
+| [pr-description](skills/pr-description/) | Turn a git diff and commit history into a reviewer-focused PR description (Why, What, Review Focus, honest Verification) — no file dumps, no fabricated test results | "PRの説明書いて", "プルリク本文作って", "diffからPRまとめて" |
 
 ## Install
 
