@@ -10,6 +10,7 @@ Each skill is a self-contained folder with a `SKILL.md` file — an instruction 
 | --- | --- | --- |
 | [commit-message](skills/commit-message/) | Writes a clear Conventional Commits message from your actual diff | You ask for a commit message — "write a commit message", "コミットメッセージ書いて" |
 | [skill-authoring](skills/skill-authoring/) | Create, improve, and verify agent skills (SKILL.md playbooks) — drafting, failure-matched guidance, baseline testing, and trigger tuning | You ask to create a skill, turn a workflow into a skill, fix an existing skill, or check one before publishing — "スキルを作りたい", "スキルを改善したい" |
+| [git-rescue](skills/git-rescue/) | Diagnose Git mistakes from symptoms and guide safe recovery — preserve the current state first, then recover with reflog and backup anchors | You committed to the wrong branch, lost commits after a reset, or are stuck in a conflict — "ブランチ間違えた", "resetで消えた", "gitやらかした" |
 
 ## Install
 
