@@ -1,1 +1,1 @@
-{"$schema":"https://skills.sh/schemas/skills.sh.schema.json","groupings":[{"description":"Skills for everyday software development with AI agents.","skills":["commit-message","skill-authoring","git-rescue"],"title":"Development"}],"notGrouped":"bottom"}
+{"$schema":"https://skills.sh/schemas/skills.sh.schema.json","groupings":[{"description":"Skills for everyday software development with AI agents.","skills":["commit-message","skill-authoring","git-rescue","debug-root-cause"],"title":"Development"}],"notGrouped":"bottom"}
