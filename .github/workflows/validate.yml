@@ -1,0 +1,45 @@
+name: Validate skills
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: pip install pyyaml
+      - name: Check every skills/*/SKILL.md
+        run: |
+          python3 - <<'EOF'
+          import pathlib, sys
+          import yaml
+
+          errors = []
+          for skill_md in sorted(pathlib.Path("skills").glob("*/SKILL.md")):
+              text = skill_md.read_text(encoding="utf-8")
+              if not text.startswith("---"):
+                  errors.append(f"{skill_md}: missing frontmatter")
+                  continue
+              try:
+                  front = yaml.safe_load(text.split("---", 2)[1])
+              except Exception as e:
+                  errors.append(f"{skill_md}: frontmatter is not valid YAML ({e})")
+                  continue
+              folder = skill_md.parent.name
+              if front.get("name") != folder:
+                  errors.append(f"{skill_md}: name '{front.get('name')}' != folder '{folder}'")
+              desc = (front.get("description") or "").strip()
+              if len(desc) < 20:
+                  errors.append(f"{skill_md}: description missing or too short")
+              if not front.get("license"):
+                  errors.append(f"{skill_md}: license missing")
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("All skills valid.")
+          EOF

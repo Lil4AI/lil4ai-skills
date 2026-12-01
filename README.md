@@ -1,0 +1,45 @@
+# lil4ai-skills
+
+A collection of skills for AI agents, built and maintained by [Lil4AI Labs](https://github.com/Lil4AI).
+
+Each skill is a self-contained folder with a `SKILL.md` file — an instruction playbook an agent loads when a task matches. The format works across agents that support the SKILL.md convention (Claude Code, Gemini CLI, Antigravity, Cursor, and many others).
+
+## Skills
+
+| Skill | What it does | Use it when |
+| --- | --- | --- |
+| [commit-message](skills/commit-message/) | Writes a clear Conventional Commits message from your actual diff | You ask for a commit message — "write a commit message", "コミットメッセージ書いて" |
+
+## Install
+
+### With the skills CLI (recommended)
+
+```bash
+# Install all skills into the current project
+npx skills add Lil4AI/lil4ai-skills
+
+# Install one skill, for your user (available in every project)
+npx skills add Lil4AI/lil4ai-skills --skill commit-message -g
+```
+
+### Manually
+
+Copy the skill folder (`skills/<name>/`) into your agent's skills directory, for example:
+
+- Claude Code: `~/.claude/skills/` (user) or `.claude/skills/` (project)
+- Antigravity / Gemini CLI: `~/.gemini/antigravity-cli/skills/`
+
+No build step — the folder works as-is.
+
+## Adding a skill
+
+1. Copy `template/` to `skills/<your-skill-name>/`.
+2. The folder name and the frontmatter `name` must match.
+3. Write the `description` with care: it is both the catalog entry and the trigger that decides when an agent loads the skill. Say what the skill does, the phrases that should trigger it, and when *not* to use it.
+4. Keep each skill self-contained — everything it needs lives inside its own folder.
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE).
+
+Copyright 2026 Lil4AI Labs
